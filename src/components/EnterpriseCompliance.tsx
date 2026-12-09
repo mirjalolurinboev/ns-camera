@@ -10,48 +10,48 @@ export function EnterpriseCompliance() {
   const activeTab = COMPLIANCE_TABS.find((t) => t.id === activeId) ?? COMPLIANCE_TABS[0];
 
   return (
-    <section id="yirik-obyektlar" className="py-16 sm:py-24">
+    <section id="yirik-obyektlar" className="bg-white py-16 text-[#0E1E42] sm:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl">
-          <p className="font-mono text-xs font-semibold uppercase tracking-[0.18em] text-[#0f766e] dark:text-[#14b8a6]">
+          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#9E1616]">
             KORXONA VA TASHKILOTLAR UCHUN
           </p>
-          <h2 className="mt-3 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl dark:text-slate-100">
+          <h2 className="mt-3 text-3xl font-bold tracking-tight text-[#0E1E42] sm:text-4xl">
             10+ kamerali yirik obyektlar va qonun talablariga mos loyihalar
           </h2>
-          <p className="mt-3 text-base leading-relaxed text-slate-600 dark:text-slate-300">
+          <p className="mt-3 text-base leading-relaxed text-[#0E1E42]/75">
             Zavod, sex, savdo majmuasi, nodavlat ta'lim va qurilish obyektlari uchun yagona dasturga jamlangan tizim va rahbariyatga tushunarli yozma smeta tayyorlaymiz.
           </p>
         </div>
 
         <div className="mt-10 grid grid-cols-1 gap-8 lg:grid-cols-12">
           <div className="space-y-4 lg:col-span-5">
-            <div className="rounded-2xl border border-slate-200/80 bg-white p-6 dark:border-slate-800 dark:bg-[#131d24]">
+            <div className="rounded-2xl border border-[#D9DADA] bg-[#F5F6F8] p-6">
               <div className="flex items-start gap-3.5">
-                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#0f766e]/10 text-[#0f766e] dark:bg-[#14b8a6]/15 dark:text-[#14b8a6]">
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#0E1E42] text-white">
                   <Buildings size={20} weight="bold" />
                 </span>
                 <div>
-                  <h3 className="text-base font-bold text-slate-900 dark:text-slate-100">
+                  <h3 className="text-base font-bold text-[#0E1E42]">
                     Barcha tizimlar yagona dasturda
                   </h3>
-                  <p className="mt-1.5 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+                  <p className="mt-1.5 text-sm leading-relaxed text-[#0E1E42]/75">
                     Kuzatuv kameralari, NVR registratorlar, PoE tarmoq, domofon, turniket va Face ID kirish nazoratini birga loyihalab o'rnatamiz.
                   </p>
                 </div>
               </div>
             </div>
 
-            <div className="rounded-2xl border border-slate-200/80 bg-white p-6 dark:border-slate-800 dark:bg-[#131d24]">
+            <div className="rounded-2xl border border-[#D9DADA] bg-[#F5F6F8] p-6">
               <div className="flex items-start gap-3.5">
-                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#0f766e]/10 text-[#0f766e] dark:bg-[#14b8a6]/15 dark:text-[#14b8a6]">
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#0E1E42] text-white">
                   <FileText size={20} weight="bold" />
                 </span>
                 <div>
-                  <h3 className="text-base font-bold text-slate-900 dark:text-slate-100">
+                  <h3 className="text-base font-bold text-[#0E1E42]">
                     Rahbariyat uchun aniq yozma smeta
                   </h3>
-                  <p className="mt-1.5 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+                  <p className="mt-1.5 text-sm leading-relaxed text-[#0E1E42]/75">
                     Obyektga mas'ul xodim murojaat qilganda, direktor yoki ta'sischiga ko'rsatish uchun qulay tayyor tijorat taklifi va xotira hisobi beriladi.
                   </p>
                 </div>
@@ -61,7 +61,7 @@ export function EnterpriseCompliance() {
             <div className="pt-2">
               <a
                 href="#ariza"
-                className="inline-flex whitespace-nowrap items-center gap-2 rounded-xl bg-[#0f766e] px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#115e59] active:scale-[0.98] dark:bg-[#14b8a6] dark:text-[#0c1317] dark:hover:bg-[#2dd4bf]"
+                className="inline-flex whitespace-nowrap items-center gap-2 rounded-xl bg-[#9E1616] px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#B51B1B] active:scale-[0.98]"
               >
                 Maslahat olish
                 <ArrowRight size={16} weight="bold" />
@@ -69,9 +69,9 @@ export function EnterpriseCompliance() {
             </div>
           </div>
 
-          <div className="rounded-2xl border border-slate-200/80 bg-[#eef3f5]/70 p-6 sm:p-8 lg:col-span-7 dark:border-slate-800 dark:bg-[#131d24]">
-            <div className="flex items-center gap-2 text-sm font-semibold text-slate-900 dark:text-slate-100">
-              <ShieldCheck size={20} weight="bold" className="text-[#0f766e] dark:text-[#14b8a6]" />
+          <div className="rounded-2xl border border-[#D9DADA] bg-[#F5F6F8] p-6 sm:p-8 lg:col-span-7">
+            <div className="flex items-center gap-2 text-sm font-semibold text-[#0E1E42]">
+              <ShieldCheck size={20} weight="bold" className="text-[#9E1616]" />
               <span>Amaldagi me'yoriy talablar (rasmiy hujjatlar asosida)</span>
             </div>
 
@@ -85,10 +85,10 @@ export function EnterpriseCompliance() {
                     role="tab"
                     aria-selected={isActive}
                     onClick={() => setActiveId(tab.id)}
-                    className={`rounded-xl px-3.5 py-2 text-sm font-medium transition-colors active:scale-[0.98] ${
+                    className={`rounded-xl border px-3.5 py-2 text-sm font-medium transition-colors active:scale-[0.98] ${
                       isActive
-                        ? 'bg-[#0f766e] text-white dark:bg-[#14b8a6] dark:text-[#0c1317]'
-                        : 'bg-white text-slate-700 hover:text-[#0f766e] dark:bg-[#0c1317] dark:text-slate-300 dark:hover:text-[#14b8a6]'
+                        ? 'border-[#0E1E42] bg-[#0E1E42] text-white'
+                        : 'border-[#D9DADA] bg-white text-[#0E1E42] hover:border-[#0E1E42]'
                     }`}
                   >
                     {tab.label}
@@ -104,32 +104,32 @@ export function EnterpriseCompliance() {
                 animate={{ opacity: 1, y: 0 }}
                 exit={reduce ? undefined : { opacity: 0, y: -6 }}
                 transition={{ duration: 0.22 }}
-                className="mt-6 rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-[#0c1317]"
+                className="mt-6 rounded-2xl border border-[#D9DADA] bg-white p-6"
               >
-                <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 pb-4 dark:border-slate-800">
-                  <span className="font-mono text-sm font-bold text-[#0f766e] dark:text-[#14b8a6]">
+                <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#D9DADA] pb-4">
+                  <span className="text-sm font-bold text-[#9E1616]">
                     {activeTab.document}
                   </span>
-                  <span className="font-mono text-xs font-medium text-slate-500 dark:text-slate-400">
+                  <span className="text-xs font-medium text-[#0E1E42]/65">
                     {activeTab.effectiveDate}
                   </span>
                 </div>
 
                 <div className="mt-4 space-y-4">
                   <div>
-                    <p className="text-xs font-semibold text-slate-500 dark:text-slate-400">
+                    <p className="text-xs font-semibold text-[#0E1E42]/65">
                       Hujjat talabi
                     </p>
-                    <p className="mt-1 text-sm leading-relaxed text-slate-800 dark:text-slate-200">
+                    <p className="mt-1 text-sm leading-relaxed text-[#0E1E42]">
                       {activeTab.requirement}
                     </p>
                   </div>
 
                   <div>
-                    <p className="text-xs font-semibold text-[#0f766e] dark:text-[#14b8a6]">
-                      NS Camera yechimi
+                    <p className="text-xs font-semibold text-[#9E1616]">
+                      ENES Security Systems yechimi
                     </p>
-                    <p className="mt-1 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+                    <p className="mt-1 text-sm leading-relaxed text-[#0E1E42]/80">
                       {activeTab.nsSolution}
                     </p>
                   </div>

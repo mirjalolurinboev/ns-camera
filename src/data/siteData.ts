@@ -1,5 +1,5 @@
 export const CONTACTS = {
-  brand: 'NS Camera',
+  brand: 'ENES Security Systems',
   location: "Namangan shahri (do'kon va ombor)",
   botHandle: '@nscamera_uz_bot',
   botUrl: 'https://t.me/nscamera_uz_bot',
@@ -53,7 +53,7 @@ export const COMPLIANCE_TABS: ComplianceTab[] = [
     document: 'Qurilish vazirligi, 14.08.2026 / No.3824',
     effectiveDate: '16.11.2026 dan va amalda',
     requirement:
-      'Lift kabinasida kuzatuv kamerasi va ikki tomonlama aloqa bo\'lishi, uy boshqaruvchilari esa kamera va domofonni doim soz saqlashi lozim.',
+      "Lift kabinasida kuzatuv kamerasi va ikki tomonlama aloqa bo'lishi, uy boshqaruvchilari esa kamera va domofonni doim soz saqlashi lozim.",
     nsSolution:
       "Lift uchun maxsus kabel va aloqa yechimlari, mavjud domofon hamda kameralarga servis xizmati ko'rsatiladi.",
   },

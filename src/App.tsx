@@ -15,7 +15,7 @@ export function App() {
   const [partnerPreset, setPartnerPreset] = useState(false);
 
   return (
-    <div className="min-h-screen bg-[#f8fafb] text-[#0f172a] dark:bg-[#0c1317] dark:text-[#f1f5f9]">
+    <div className="min-h-screen bg-[#0E1E42] text-white">
       <Navbar />
       <main>
         <Hero />

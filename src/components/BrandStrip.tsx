@@ -8,8 +8,8 @@ export function BrandStrip() {
             x="0"
             y="21"
             fill="currentColor"
-            fontFamily="Plus Jakarta Sans, sans-serif"
-            fontWeight="800"
+            fontFamily="PP Neue Montreal, sans-serif"
+            fontWeight="700"
             fontSize="18"
             letterSpacing="0.06em"
           >
@@ -26,8 +26,8 @@ export function BrandStrip() {
             x="0"
             y="21"
             fill="currentColor"
-            fontFamily="Plus Jakarta Sans, sans-serif"
-            fontWeight="800"
+            fontFamily="PP Neue Montreal, sans-serif"
+            fontWeight="700"
             fontSize="19"
             letterSpacing="0.04em"
           >
@@ -44,7 +44,7 @@ export function BrandStrip() {
             x="0"
             y="21"
             fill="currentColor"
-            fontFamily="Plus Jakarta Sans, sans-serif"
+            fontFamily="PP Neue Montreal, sans-serif"
             fontWeight="700"
             fontSize="17"
             letterSpacing="0.04em"
@@ -62,8 +62,8 @@ export function BrandStrip() {
             x="0"
             y="21"
             fill="currentColor"
-            fontFamily="Plus Jakarta Sans, sans-serif"
-            fontWeight="800"
+            fontFamily="PP Neue Montreal, sans-serif"
+            fontWeight="700"
             fontSize="19"
             letterSpacing="0.08em"
           >
@@ -80,7 +80,7 @@ export function BrandStrip() {
             x="0"
             y="21"
             fill="currentColor"
-            fontFamily="Plus Jakarta Sans, sans-serif"
+            fontFamily="PP Neue Montreal, sans-serif"
             fontWeight="700"
             fontSize="18"
             letterSpacing="0.04em"
@@ -95,13 +95,13 @@ export function BrandStrip() {
   return (
     <section
       aria-label="Mavjud brendlar"
-      className="border-y border-slate-200/80 bg-[#eef3f5]/70 py-8 dark:border-slate-800/80 dark:bg-[#111a20]"
+      className="border-y border-[#D9DADA] bg-[#F5F6F8] py-8"
     >
       <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-8 px-4 sm:px-6 lg:px-8">
         {brands.map((brand) => (
           <div
             key={brand.name}
-            className="text-slate-500 transition-colors hover:text-slate-900 dark:text-slate-400 dark:hover:text-slate-100"
+            className="text-[#0E1E42]/65 transition-colors hover:text-[#0E1E42]"
           >
             {brand.svg}
           </div>
