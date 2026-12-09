@@ -39,11 +39,11 @@ export function OfferConfigurator({ onSelectOffer }: OfferConfiguratorProps) {
       };
     }
 
-    if (count === 'promo4') {
+    if (count === 'four') {
       return {
-        title: "4 talik tayyor aksiya komplekti ($219, o'rnatish bilan)",
-        desc: "Uy va do'konlar uchun tayyor to'plam. Ustalar o'rnatib, telefonga ulab beradi va 3 oylik servis kafolati rasmiylashtiriladi.",
-        badge: 'Aksiya taklifi',
+        title: "Uy va kichik obyektlar uchun 3-4 kamerali komplekt",
+        desc: "Hovli, darvoza yoki do'konni to'liq qamrab oluvchi to'plam. Ustalar o'rnatib, telefonga ulab beradi va 3 oylik servis kafolati rasmiylashtiriladi.",
+        badge: 'Tayyor komplekt',
       };
     }
 
@@ -81,34 +81,25 @@ export function OfferConfigurator({ onSelectOffer }: OfferConfiguratorProps) {
   };
 
   return (
-    <section id="aksiya" className="border-y border-slate-200/80 bg-[#eef3f5]/60 py-16 sm:py-24 dark:border-slate-800/80 dark:bg-[#10181d]">
+    <section id="tanlash" className="border-y border-slate-200/80 bg-[#eef3f5]/60 py-16 sm:py-24 dark:border-slate-800/80 dark:bg-[#10181d]">
       <div className="mx-auto grid max-w-7xl grid-cols-1 gap-8 px-4 sm:px-6 lg:grid-cols-12 lg:gap-10 lg:px-8">
         <div className="flex flex-col justify-between rounded-2xl border border-[#0f766e]/25 bg-white p-7 sm:p-9 lg:col-span-5 dark:border-[#14b8a6]/30 dark:bg-[#131d24]">
           <div>
             <span className="inline-block rounded-lg bg-[#0f766e]/10 px-3 py-1 font-mono text-xs font-semibold text-[#0f766e] dark:bg-[#14b8a6]/15 dark:text-[#14b8a6]">
-              DOIMIY AKSIYA
+              SHAFFOF HISOB-KITOB
             </span>
 
-            <div className="mt-5 flex items-baseline gap-3">
-              <span className="font-mono text-5xl font-extrabold tracking-tight text-slate-900 dark:text-slate-100">
-                $219
-              </span>
-              <span className="text-sm font-medium text-slate-600 dark:text-slate-300">
-                o'rnatish xizmati bilan
-              </span>
-            </div>
-
-            <h2 className="mt-3 text-2xl font-bold tracking-tight text-slate-900 dark:text-slate-100">
-              4 talik tayyor kamera komplekti
+            <h2 className="mt-5 text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl dark:text-slate-100">
+              Obyektingizga mos tizim va oldindan aniq hisob
             </h2>
 
             <p className="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
-              Uy, hovli va kichik do'konlar uchun aniq belgilangan narx. Aniq kamera tarkibi obyekt sharoitiga qarab mutaxassis bilan oldindan kelishiladi.
+              Kamera turi, registrator, xotira diski va kabel hajmi obyektingiz sharoitiga qarab oldindan yozma kelishiladi.
             </p>
 
             <ul className="mt-6 space-y-3">
               {[
-                '4 ta kuzatuv kamerasi va yozib olish jamlanmasi',
+                'Simli IP, Wi-Fi yoki 4G quyosh panelli komplekt yig\'ish',
                 "Ustalar tomonidan o'rnatish va telefonga ulab berish",
                 "Qilingan montaj ishlariga 3 oylik servis kafolati",
                 "Ish boshlanishidan oldin kelishilgan aniq summa",
@@ -129,10 +120,10 @@ export function OfferConfigurator({ onSelectOffer }: OfferConfiguratorProps) {
             type="button"
             onClick={() => {
               onSelectOffer({
-                place: 'Uy yoki do\'kon',
-                count: '4 talik aksiya ($219)',
+                place: 'Uy yoki biznes obyekti',
+                count: 'Mutaxassis bilan aniqlanadi',
                 internet: 'Mutaxassis bilan aniqlanadi',
-                recommendation: "4 talik komplekt - $219 (o'rnatish bilan)",
+                recommendation: "Obyektga mos komplekt va aniq yozma hisob",
               });
               document.getElementById('ariza')?.scrollIntoView({ behavior: 'smooth' });
             }}

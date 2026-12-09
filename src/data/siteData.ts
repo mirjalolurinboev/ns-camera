@@ -11,7 +11,7 @@ export const CONTACTS = {
 
 export const NAV_LINKS = [
   { label: 'Yechimlar', href: '#yechimlar' },
-  { label: '4 talik aksiya', href: '#aksiya' },
+  { label: 'Komplekt tanlash', href: '#tanlash' },
   { label: 'Yirik obyektlar', href: '#yirik-obyektlar' },
   { label: 'Ustalarga', href: '#ustalarga' },
   { label: 'Savollar', href: '#savollar' },
@@ -82,7 +82,7 @@ export const PLACE_TYPES: ConfigOption[] = [
 
 export const CAMERA_COUNTS: ConfigOption[] = [
   { id: 'small', label: '1-2 ta kamera' },
-  { id: 'promo4', label: '4 talik aksiya ($219)' },
+  { id: 'four', label: '3-4 ta kamera' },
   { id: 'mid', label: '5-9 ta kamera' },
   { id: 'large', label: '10+ yirik obyekt' },
 ];
@@ -109,9 +109,9 @@ export const FAQ_ITEMS: FaqItem[] = [
       "Elektr uzilishi tez-tez uchraydigan joylar uchun quyosh panelli va ichki akkumulyatorli kameralar, shuningdek registratorli tizimlar uchun zaxira quvvat (UPS) yechimlarini taklif qilamiz.",
   },
   {
-    question: "$219 lik 4 talik aksiya narxi usta borgandan keyin o'zgarib ketmaydimi?",
+    question: "Kelishilgan narx usta joyiga borgandan keyin o'zgarib ketmaydimi?",
     answer:
-      "Yo'q, standart 4 talik aksiya narxi o'rnatish xizmati bilan $219 etib belgilangan. Obyektingizda qo'shimcha uzunlikdagi kabel, maxsus quti yoki boshqa talablar chiqsa, bu ish boshlanishidan oldin kelishiladi va yozma tarzda aytiladi.",
+      "Yo'q. Obyekt sharoiti, kerakli kamera soni, xotira hajmi va kabel uzunligi ish boshlanishidan oldin aniqlanib, aniq summa oldindan kelishiladi. Kutilmagan qo'shimcha to'lovlar chiqarilmaydi.",
   },
   {
     question: "Kafolat necha oy va kamera buzilsa kim kelib tuzatadi?",

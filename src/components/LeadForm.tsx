@@ -10,17 +10,16 @@ interface LeadFormProps {
 
 const REQUEST_TYPES = [
   'Uy yoki hovli (1-9 kamera)',
-  "4 talik aksiya komplekti ($219)",
   "Do'kon, ofis yoki kichik biznes",
   'Yirik obyekt (10+ kamera)',
-  'Usta / do\'kon uchun optom hamkorlik',
+  "Usta / do'kon uchun optom hamkorlik",
   "Mavjud kamerani ta'mirlash / servis",
 ];
 
 export function LeadForm({ selectedSummary, partnerPreset }: LeadFormProps) {
   const [name, setName] = useState('');
   const [phone, setPhone] = useState('');
-  const [requestType, setRequestType] = useState(REQUEST_TYPES[1]);
+  const [requestType, setRequestType] = useState(REQUEST_TYPES[0]);
   const [note, setNote] = useState('');
   const [error, setError] = useState('');
   const [submitting, setSubmitting] = useState(false);
@@ -29,7 +28,7 @@ export function LeadForm({ selectedSummary, partnerPreset }: LeadFormProps) {
 
   useEffect(() => {
     if (partnerPreset) {
-      setRequestType(REQUEST_TYPES[4]);
+      setRequestType(REQUEST_TYPES[3]);
       setNote("Optom narx-varaq (prays) va hamkorlik shartlari bo'yicha ma'lumot kerak.");
     }
   }, [partnerPreset]);
@@ -37,11 +36,9 @@ export function LeadForm({ selectedSummary, partnerPreset }: LeadFormProps) {
   useEffect(() => {
     if (!selectedSummary) return;
     if (selectedSummary.count.includes('10+')) {
-      setRequestType(REQUEST_TYPES[3]);
-    } else if (selectedSummary.count.includes('4 talik')) {
-      setRequestType(REQUEST_TYPES[1]);
-    } else if (selectedSummary.place.includes("Do'kon")) {
       setRequestType(REQUEST_TYPES[2]);
+    } else if (selectedSummary.place.includes("Do'kon")) {
+      setRequestType(REQUEST_TYPES[1]);
     } else {
       setRequestType(REQUEST_TYPES[0]);
     }
