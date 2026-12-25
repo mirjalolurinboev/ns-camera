@@ -6,7 +6,7 @@ export const CONTACTS = {
   instagramHandle: '@ns.camera.namangan',
   instagramUrl: 'https://instagram.com/ns.camera.namangan',
   telegramChannelUrl: 'https://t.me/nskamera',
-  telegramChannelLabel: 'NS Camera Namangan',
+  telegramChannelLabel: 'ENES Namangan',
 } as const;
 
 export const NAV_LINKS = [
